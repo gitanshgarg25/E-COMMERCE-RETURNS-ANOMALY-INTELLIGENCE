@@ -1,0 +1,4 @@
+return_status,return_requests,pct_of_requests,total_units,avg_days_to_return,min_days,max_days,total_refund_inr,total_reverse_logistics_inr
+Completed,12539,90.67,12870,4.46,0,14,22189759.1,2114834.5
+Pending,692,5.0,711,4.53,0,14,1243855.7,116210.82
+Rejected,599,4.33,615,4.35,0,14,0.0,102738.56

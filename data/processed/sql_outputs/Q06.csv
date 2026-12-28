@@ -1,0 +1,8 @@
+category_name,delivered_orders,delivered_units,returned_units,return_rate_pct,share_of_units_pct,share_of_returns_pct,contribution_index,cumulative_return_share_pct,refund_inr,reverse_logistics_inr
+Bottomwear,18869,22274,4679,21.01,34.72,36.36,1.05,36.36,8837783.05,843429.17
+Ethnic Wear,17505,20542,4410,21.47,32.02,34.27,1.07,70.62,8831970.7,799801.81
+Topwear,9128,10304,1875,18.2,16.06,14.57,0.91,85.19,2336127.0,340717.29
+Dresses & Jumpsuits,5204,5800,1271,21.91,9.04,9.88,1.09,95.07,2441348.35,235009.47
+Accessories & Beauty,2994,3325,310,9.32,5.18,2.41,0.46,97.47,586448.3,57682.6
+Footwear,1223,1336,263,19.69,2.08,2.04,0.98,99.52,312805.9,46821.05
+Home & Lifestyle,517,573,62,10.82,0.89,0.48,0.54,100.0,87131.5,10322.49

@@ -1,0 +1,6 @@
+payment_group,payment_method,total_orders,rto_orders,rto_rate_pct,delivered_units,returned_units,unit_return_rate_pct,delivered_aov_inr,reverse_logistics_inr
+COD,COD,17935,992,5.53,22332,5088,22.78,2368.03,1041550.64
+Prepaid,Wallet/NetBanking,2776,36,1.3,3677,692,18.82,2358.06,117008.29
+Prepaid,UPI,19302,282,1.46,25135,4682,18.63,2356.23,779601.38
+Prepaid,Credit Card,6906,119,1.72,8967,1663,18.55,2341.7,273054.07
+Prepaid,Debit Card,3081,44,1.43,4043,745,18.43,2372.59,122569.5

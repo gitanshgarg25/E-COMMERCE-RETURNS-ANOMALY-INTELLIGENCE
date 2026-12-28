@@ -1,0 +1,9 @@
+case_label,period_label,delivered_units,returned_units,return_rate_pct,size_fit_pct,quality_pct,image_mismatch_pct,wrong_product_pct,cod_share_pct,new_cust_share_pct
+Case 1: Tokyo Talkies Bottomwear,Rest of Year (Baseline),4622,974,21.07,9.82,3.5,2.4,1.17,34.89,32.96
+Case 1: Tokyo Talkies Bottomwear,Anomaly Window,736,293,39.81,27.45,3.26,2.72,2.04,34.44,18.23
+Case 2: SASSAFRAS Topwear,Rest of Year (Baseline),1006,171,17.0,7.46,2.98,1.79,0.6,33.62,33.51
+Case 2: SASSAFRAS Topwear,Anomaly Window,247,79,31.98,8.1,19.84,4.05,1.21,35.81,17.47
+Case 3: Anouk Ethnic Wear,Rest of Year (Baseline),6504,1286,19.77,8.67,2.97,2.44,1.29,33.97,31.59
+Case 3: Anouk Ethnic Wear,Anomaly Window,1062,403,37.95,7.91,4.43,22.03,1.51,34.62,26.99
+Case 4: Roadster Bottomwear,Rest of Year (Baseline),3573,685,19.17,8.9,3.19,2.27,1.48,35.52,33.48
+Case 4: Roadster Bottomwear,Anomaly Window,472,185,39.19,5.72,3.81,2.33,24.15,34.8,8.12

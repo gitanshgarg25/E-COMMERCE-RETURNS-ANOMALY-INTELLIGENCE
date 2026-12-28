@@ -1,0 +1,5 @@
+return_cohort,customer_count,pct_of_multi_order_customers,avg_orders_per_customer,total_delivered_units,total_returned_units,cohort_return_rate_pct,avg_aov_inr,cod_share_pct,size_share_of_returns_pct
+Zero-Return (0%),2203,29.15,3.97,11445,0,0.0,2237.06,33.4,
+Low-Return (1-25%),2958,39.14,5.19,21982,3793,17.26,2495.62,34.42,43.47
+Moderate-Return (26-50%),2042,27.02,4.69,12972,4750,36.62,2310.09,36.11,41.16
+High-Return (>50%),355,4.7,3.79,1696,1117,65.86,2144.76,37.95,41.18

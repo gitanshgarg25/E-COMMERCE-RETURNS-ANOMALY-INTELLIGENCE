@@ -1,0 +1,500 @@
+brand_id,brand_name,brand_slug,brand_tier,catalog_sku_count,avg_catalog_price_inr,primary_category,is_focus_brand
+1,Anouk,anouk,Mid-Market,207,1582.82,Ethnic Wear,1
+2,Tokyo Talkies,tokyotalkies,Mid-Market,164,1487.68,Bottomwear,1
+3,Roadster,roadster,Mid-Market,127,1888.76,Bottomwear,1
+4,SASSAFRAS,sassafras,Mid-Market,127,1742.37,Bottomwear,1
+5,Biba,biba,Mid-Market,95,2343.39,Ethnic Wear,1
+6,Libas,libas,Mid-Market,78,1497.46,Ethnic Wear,1
+7,Sangria,sangria,Mid-Market,77,1825.75,Ethnic Wear,1
+8,Vishudh,vishudh,Mid-Market,73,1712.71,Ethnic Wear,1
+9,MANGO,mango,Premium,66,3450.7,Bottomwear,1
+10,Global Desi,globaldesi,Value,60,984.75,Topwear,1
+11,Clora Creation,cloracreation,Mid-Market,54,1470.11,Bottomwear,1
+12,Shree,shree,Value,47,738.47,Ethnic Wear,1
+13,STREET 9,street9,Mid-Market,46,2016.39,Bottomwear,1
+14,URBANIC,urbanic,Mid-Market,43,1606.28,Bottomwear,1
+15,DressBerry,dressberry,Mid-Market,41,1720.95,Dresses & Jumpsuits,1
+16,HERE&NOW,herenow,Mid-Market,41,1564.85,Ethnic Wear,1
+17,High Star,highstar,Mid-Market,39,1694.13,Bottomwear,1
+18,Varanga,varanga,Premium,39,3265.74,Ethnic Wear,1
+19,W,w,Mid-Market,38,2579.39,Ethnic Wear,1
+20,Parx,parx,Value,34,757.59,Topwear,1
+21,plusS,pluss,Mid-Market,32,1876.31,Topwear,1
+22,Jaipur Kurti,jaipurkurti,Mid-Market,31,1704.35,Ethnic Wear,1
+23,Miss Chase,misschase,Mid-Market,30,2277.07,Bottomwear,1
+24,Mast & Harbour,mastharbour,Mid-Market,29,1769.69,Bottomwear,1
+25,Berrylush,berrylush,Mid-Market,28,1853.0,Bottomwear,1
+26,Bhama Couture,bhamacouture,Mid-Market,27,2184.59,Topwear,0
+27,H&M,hm,Mid-Market,27,1380.48,Bottomwear,0
+28,SOJANYA,sojanya,Mid-Market,27,1410.67,Ethnic Wear,0
+29,FableStreet,fablestreet,Mid-Market,26,2237.31,Bottomwear,0
+30,Shae by SASSAFRAS,shaebysassafras,Mid-Market,26,1652.69,Topwear,0
+31,Athena,athena,Mid-Market,24,1932.33,Topwear,0
+32,Fabindia,fabindia,Mid-Market,24,1829.0,Ethnic Wear,0
+33,People,people,Mid-Market,24,1186.5,Bottomwear,0
+34,all about you,allaboutyou,Mid-Market,24,2190.67,Bottomwear,0
+35,Indo Era,indoera,Premium,23,3999.0,Ethnic Wear,0
+36,PARFAIT,parfait,Mid-Market,23,1416.83,Topwear,0
+37,HRX by Hrithik Roshan,hrxbyhrithikroshan,Mid-Market,22,1630.82,Bottomwear,0
+38,KASSUALLY,kassually,Mid-Market,21,1958.52,Bottomwear,0
+39,DEYANN,deyann,Mid-Market,20,1661.15,Ethnic Wear,0
+40,DOLCE CRUDO,dolcecrudo,Mid-Market,20,2778.8,Bottomwear,0
+41,Freehand,freehand,Value,19,940.58,Ethnic Wear,0
+42,Gini and Jony,giniandjony,Value,19,998.21,Bottomwear,0
+43,Moda Rapido,modarapido,Mid-Market,19,1946.89,Bottomwear,0
+44,YK,yk,Value,19,1068.47,Ethnic Wear,0
+45,anayna,anayna,Mid-Market,19,2060.37,Ethnic Wear,0
+46,Anubhutee,anubhutee,Premium,18,2962.33,Ethnic Wear,0
+47,Inddus,inddus,Mid-Market,18,2918.39,Ethnic Wear,0
+48,KALINI,kalini,Premium,18,3043.5,Ethnic Wear,0
+49,Sera,sera,Mid-Market,18,1280.72,Bottomwear,0
+50,ZOLA,zola,Premium,18,3255.22,Bottomwear,0
+51,even,even,Value,18,696.78,Ethnic Wear,0
+52,Aj DEZInES,ajdezines,Mid-Market,17,1301.65,Ethnic Wear,0
+53,Ethnicity,ethnicity,Value,17,1124.59,Ethnic Wear,0
+54,Nayo,nayo,Mid-Market,17,1930.18,Ethnic Wear,0
+55,SPYKAR,spykar,Mid-Market,17,1346.94,Bottomwear,1
+56,See Designs,seedesigns,Mid-Market,17,1406.18,Ethnic Wear,0
+57,TAG 7,tag7,Mid-Market,17,2572.12,Bottomwear,0
+58,INDYA,indya,Mid-Market,16,2053.44,Topwear,0
+59,Ishin,ishin,Premium,16,4097.75,Ethnic Wear,0
+60,SEJ by Nisha Gupta,sejbynishagupta,Value,16,896.5,Home & Lifestyle,0
+61,Vero Moda,veromoda,Premium,16,3342.75,Dresses & Jumpsuits,0
+62,AHIKA,ahika,Mid-Market,15,1874.67,Ethnic Wear,0
+63,GRACIT,gracit,Mid-Market,15,1427.87,Bottomwear,0
+64,IMARA,imara,Value,15,1291.0,Ethnic Wear,0
+65,Levis,levis,Premium,15,3599.0,Bottomwear,0
+66,Soch,soch,Value,15,1027.27,Ethnic Wear,0
+67,VASTRAMAY,vastramay,Mid-Market,15,1573.53,Ethnic Wear,0
+68,Harpa,harpa,Mid-Market,14,1206.14,Topwear,0
+69,Mayra,mayra,Mid-Market,14,1409.29,Topwear,0
+70,ONLY,only,Premium,14,2870.43,Bottomwear,0
+71,Ahalyaa,ahalyaa,Premium,13,3485.46,Ethnic Wear,0
+72,ID,id,Mid-Market,13,2115.23,Home & Lifestyle,0
+73,RAJUBHAI HARGOVINDAS,rajubhaihargovindas,Mid-Market,13,1612.08,Ethnic Wear,0
+74,RANGMANCH BY PANTALOONS,rangmanchbypantaloons,Value,13,883.62,Bottomwear,0
+75,AURELIA,aurelia,Mid-Market,12,1559.42,Bottomwear,0
+76,Myshka,myshka,Mid-Market,12,2882.33,Ethnic Wear,0
+77,NEUDIS,neudis,Mid-Market,12,2032.33,Bottomwear,0
+78,RARE,rare,Mid-Market,12,1672.5,Bottomwear,0
+79,Revolution,revolution,Mid-Market,12,2016.58,Bottomwear,0
+80,SCORPIUS,scorpius,Mid-Market,12,1874.08,Bottomwear,0
+81,Taavi,taavi,Mid-Market,12,2115.67,Topwear,0
+82,U&F,uf,Mid-Market,12,1865.67,Bottomwear,0
+83,studio rasa,studiorasa,Mid-Market,12,2032.33,Bottomwear,0
+84,British Club,britishclub,Value,11,735.82,Ethnic Wear,0
+85,Cottinfab,cottinfab,Mid-Market,11,1825.55,Dresses & Jumpsuits,0
+86,GERUA,gerua,Value,11,1091.73,Ethnic Wear,0
+87,JEWEL JUNCTION,jeweljunction,Value,11,539.0,Accessories & Beauty,0
+88,Oxolloxo,oxolloxo,Mid-Market,11,1917.18,Bottomwear,0
+89,SOUNDARYA,soundarya,Value,11,1271.73,Bottomwear,0
+90,her by invictus,herbyinvictus,Mid-Market,11,1379.36,Home & Lifestyle,0
+91,AKKRITI BY PANTALOONS,akkritibypantaloons,Value,10,988.3,Bottomwear,0
+92,FabAlley,faballey,Mid-Market,10,2080.0,Dresses & Jumpsuits,0
+93,Go Colors,gocolors,Value,10,854.0,Bottomwear,0
+94,InWeave,inweave,Mid-Market,10,3089.0,Bottomwear,0
+95,Jompers,jompers,Value,10,1121.1,Ethnic Wear,0
+96,Juniper,juniper,Mid-Market,10,2018.9,Dresses & Jumpsuits,0
+97,Marks & Spencer,marksspencer,Premium,10,3249.0,Bottomwear,0
+98,Pepe Jeans,pepejeans,Mid-Market,10,2449.0,Bottomwear,0
+99,Saffron Threads,saffronthreads,Mid-Market,10,1534.0,Bottomwear,0
+100,Story@home,storyhome,Mid-Market,10,1173.0,Home & Lifestyle,0
+101,Campus Sutra,campussutra,Value,9,875.89,Topwear,0
+102,DKNY,dkny,Premium,9,13331.67,Accessories & Beauty,0
+103,Flying Machine,flyingmachine,Mid-Market,9,1976.78,Bottomwear,0
+104,Harvard,harvard,Mid-Market,9,1753.78,Bottomwear,0
+105,House of Pataudi,houseofpataudi,Mid-Market,9,2834.56,Ethnic Wear,0
+106,KISAH,kisah,Premium,9,3519.56,Ethnic Wear,0
+107,Lady Lyka,ladylyka,Value,9,499.89,Topwear,0
+108,RARE ROOTS,rareroots,Value,9,866.22,Ethnic Wear,0
+109,Trend Arrest,trendarrest,Mid-Market,9,1325.67,Bottomwear,0
+110,max,max,Value,9,599.0,Bottomwear,0
+111,Chemistry,chemistry,Mid-Market,8,1886.5,Bottomwear,0
+112,Janasya,janasya,Mid-Market,8,1618.88,Topwear,0
+113,La Firangi,lafirangi,Value,8,830.25,Ethnic Wear,0
+114,The Indian Garage Co,theindiangarageco,Value,8,520.88,Ethnic Wear,0
+115,Uptownie Lite,uptownielite,Mid-Market,8,2211.5,Bottomwear,0
+116,Yuris,yuris,Premium,8,3511.5,Ethnic Wear,0
+117,Zastraa,zastraa,Premium,8,2549.0,Bottomwear,0
+118,Aarika,aarika,Value,7,1331.57,Ethnic Wear,0
+119,Bvlgari,bvlgari,Premium,7,8985.71,Accessories & Beauty,0
+120,HIGHLANDER,highlander,Value,7,870.43,Bottomwear,0
+121,Homesake,homesake,Mid-Market,7,1752.29,Home & Lifestyle,0
+122,Orchid Blues,orchidblues,Mid-Market,7,1699.0,Bottomwear,0
+123,SHAYE,shaye,Mid-Market,7,2213.43,Topwear,0
+124,Style Quotient,stylequotient,Mid-Market,7,1189.0,Accessories & Beauty,0
+125,The Dry State,thedrystate,Mid-Market,7,1570.43,Bottomwear,0
+126,20Dresses,20dresses,Mid-Market,6,2095.0,Dresses & Jumpsuits,0
+127,AND,and,Premium,6,2582.33,Accessories & Beauty,0
+128,Abhiyuthan,abhiyuthan,Value,6,1114.0,Ethnic Wear,0
+129,AccessHer,accessher,Value,6,518.0,Topwear,0
+130,Antheaa,antheaa,Mid-Market,6,1855.67,Bottomwear,0
+131,FOREVER 21,forever21,Value,6,1032.33,Topwear,0
+132,Hangup,hangup,Value,6,1389.83,Ethnic Wear,0
+133,K&U,ku,Mid-Market,6,1749.0,Ethnic Wear,0
+134,Kook N Keech,kooknkeech,Mid-Market,6,1849.0,Topwear,0
+135,Manish Creations,manishcreations,Mid-Market,6,2282.33,Accessories & Beauty,0
+136,Melange by Lifestyle,melangebylifestyle,Value,6,719.0,Bottomwear,0
+137,PATRORNA,patrorna,Mid-Market,6,2065.67,Bottomwear,0
+138,Peter England,peterengland,Value,6,772.83,Ethnic Wear,0
+139,Popnetic,popnetic,Mid-Market,6,1832.33,Bottomwear,0
+140,Rangriti,rangriti,Value,6,825.67,Ethnic Wear,0
+141,Raymond,raymond,Mid-Market,6,1845.67,Bottomwear,0
+142,Raymond Home,raymondhome,Mid-Market,6,2384.5,Home & Lifestyle,0
+143,SWAGG INDIA,swaggindia,Premium,6,3582.33,Ethnic Wear,0
+144,Studio Shringaar,studioshringaar,Premium,6,3831.67,Accessories & Beauty,0
+145,StyleStone,stylestone,Mid-Market,6,1865.67,Dresses & Jumpsuits,0
+146,TAG 7 PLUS,tag7plus,Premium,6,2879.0,Bottomwear,0
+147,Urban Dog,urbandog,Value,6,399.0,Accessories & Beauty,0
+148,ZIYAA,ziyaa,Mid-Market,6,2485.33,Ethnic Wear,0
+149,AKS,aks,Value,5,993.0,Dresses & Jumpsuits,0
+150,BROADSTAR,broadstar,Mid-Market,5,2699.0,Bottomwear,0
+151,Bollywood Vogue,bollywoodvogue,Premium,5,7599.6,Ethnic Wear,0
+152,BownBee,bownbee,Value,5,1002.0,Ethnic Wear,0
+153,Difference of Opinion,differenceofopinion,Value,5,499.0,Topwear,0
+154,EXTRA LOVE BY LIBAS,extralovebylibas,Mid-Market,5,3059.0,Ethnic Wear,0
+155,Friskers,friskers,Value,5,798.8,Topwear,0
+156,Ginger by Lifestyle,gingerbylifestyle,Mid-Market,5,1359.0,Bottomwear,0
+157,Hypernation,hypernation,Value,5,959.0,Ethnic Wear,0
+158,I Know,iknow,Mid-Market,5,1985.0,Ethnic Wear,0
+159,KAANCHIE NANGGIA,kaanchienanggia,Premium,5,2901.0,Ethnic Wear,0
+160,Kazo,kazo,Mid-Market,5,2061.0,Bottomwear,0
+161,Khushal K,khushalk,Premium,5,4679.0,Ethnic Wear,0
+162,Kotty,kotty,Mid-Market,5,2199.0,Bottomwear,0
+163,Kvsfab,kvsfab,Premium,5,7605.0,Ethnic Wear,0
+164,Lakme,lakme,Value,5,440.0,Home & Lifestyle,0
+165,MASPAR,maspar,Value,5,1485.2,Home & Lifestyle,0
+166,MIAH Decor,miahdecor,Value,5,1482.6,Home & Lifestyle,0
+167,Miaz Lifestyle,miazlifestyle,Value,5,1139.0,Bottomwear,0
+168,Purple State,purplestate,Mid-Market,5,1451.0,Bottomwear,0
+169,QOMN,qomn,Mid-Market,5,1379.0,Topwear,0
+170,Svanik,svanik,Value,5,831.0,Ethnic Wear,0
+171,TREEMODA,treemoda,Mid-Market,5,2329.0,Ethnic Wear,0
+172,Veni Vidi Vici,venividivici,Mid-Market,5,1194.0,Topwear,0
+173,Wintage,wintage,Value,5,993.0,Ethnic Wear,0
+174,ether,ether,Mid-Market,5,1619.0,Bottomwear,0
+175,fabGLOBAL,fabglobal,Mid-Market,5,2079.0,Topwear,0
+176,ANAISA,anaisa,Mid-Market,4,1450.25,Dresses & Jumpsuits,0
+177,ANVI Be Yourself,anvibeyourself,Mid-Market,4,1779.0,Bottomwear,0
+178,Allen Solly Woman,allensollywoman,Mid-Market,4,1459.25,Bottomwear,0
+179,Bitterlime,bitterlime,Mid-Market,4,999.0,Bottomwear,0
+180,Chkokko,chkokko,Mid-Market,4,2497.5,Bottomwear,0
+181,DEEBACO,deebaco,Mid-Market,4,2299.5,Bottomwear,0
+182,Darzi,darzi,Mid-Market,4,1349.0,Bottomwear,0
+183,Dupatta Bazaar,dupattabazaar,Value,4,645.25,Ethnic Wear,0
+184,JBN Creation,jbncreation,Mid-Market,4,1022.0,Ethnic Wear,0
+185,Just Wow,justwow,Premium,4,2998.0,Bottomwear,0
+186,Kira Plus,kiraplus,Mid-Market,4,1901.5,Ethnic Wear,0
+187,Kraus Jeans,krausjeans,Mid-Market,4,1520.0,Bottomwear,0
+188,Magnetic Designs,magneticdesigns,Mid-Market,4,1849.0,Dresses & Jumpsuits,0
+189,Manyavar,manyavar,Mid-Market,4,2449.0,Ethnic Wear,0
+190,Marie Claire,marieclaire,Mid-Market,4,1699.0,Bottomwear,0
+191,Missguided,missguided,Premium,4,3227.5,Dresses & Jumpsuits,0
+192,N-Gal,ngal,Value,4,899.0,Bottomwear,0
+193,Ode by House of Pataudi,odebyhouseofpataudi,Premium,4,2449.0,Ethnic Wear,0
+194,PARIS HAMILTON,parishamilton,Mid-Market,4,1999.0,Bottomwear,0
+195,Palm Tree,palmtree,Value,4,776.5,Topwear,0
+196,QUIERO,quiero,Mid-Market,4,2289.75,Accessories & Beauty,0
+197,RG DESIGNERS,rgdesigners,Mid-Market,4,1288.25,Ethnic Wear,0
+198,Rigo,rigo,Mid-Market,4,1124.0,Bottomwear,0
+199,Ritu Kumar,ritukumar,Mid-Market,4,2613.75,Ethnic Wear,0
+200,River Of Design Jeans,riverofdesignjeans,Mid-Market,4,1824.0,Bottomwear,0
+201,SHINOY,shinoy,Mid-Market,4,1874.0,Ethnic Wear,0
+202,Sztori,sztori,Mid-Market,4,1724.0,Ethnic Wear,0
+203,TABARD,tabard,Mid-Market,4,2004.0,Ethnic Wear,0
+204,Vastraa Fusion,vastraafusion,Mid-Market,4,1999.0,Bottomwear,0
+205,WISSTLER,wisstler,Value,4,799.0,Bottomwear,0
+206,YASH GALLERY,yashgallery,Premium,4,2674.0,Ethnic Wear,0
+207,ahilya,ahilya,Premium,4,6437.25,Accessories & Beauty,0
+208,bebe,bebe,Mid-Market,4,2374.0,Bottomwear,0
+209,kipek,kipek,Mid-Market,4,2336.5,Ethnic Wear,0
+210,AMERICAN EAGLE OUTFITTERS,americaneagleoutfitters,Premium,3,4199.0,Bottomwear,0
+211,Anekaant,anekaant,Value,3,764.0,Topwear,0
+212,Azira,azira,Mid-Market,3,1432.33,Ethnic Wear,0
+213,Belle Fille,bellefille,Mid-Market,3,1665.67,Accessories & Beauty,0
+214,BuckleUp,buckleup,Value,3,449.0,Accessories & Beauty,0
+215,Chitwan Mohan,chitwanmohan,Mid-Market,3,1172.33,Ethnic Wear,0
+216,Crimsoune Club,crimsouneclub,Mid-Market,3,1499.0,Bottomwear,0
+217,Cross Court,crosscourt,Value,3,560.67,Ethnic Wear,0
+218,Divena,divena,Mid-Market,3,2799.0,Bottomwear,0
+219,Divine Casa,divinecasa,Value,3,689.0,Home & Lifestyle,0
+220,Ethnix by Raymond,ethnixbyraymond,Mid-Market,3,2155.33,Ethnic Wear,0
+221,FASHION DEPTH,fashiondepth,Mid-Market,3,1999.0,Ethnic Wear,0
+222,Flambeur,flambeur,Mid-Market,3,2249.0,Topwear,0
+223,Fusion Beats,fusionbeats,Value,3,1332.33,Bottomwear,0
+224,GULMOHAR JAIPUR,gulmoharjaipur,Mid-Market,3,2099.0,Ethnic Wear,0
+225,KETCH,ketch,Mid-Market,3,1032.33,Ethnic Wear,0
+226,Laado - Pamper Yourself,laadopamperyourself,Mid-Market,3,1960.0,Bottomwear,0
+227,LilPicks,lilpicks,Value,3,708.0,Ethnic Wear,0
+228,MABISH by Sonal Jain,mabishbysonaljain,Premium,3,2839.67,Dresses & Jumpsuits,0
+229,MBE,mbe,Premium,3,2999.0,Accessories & Beauty,0
+230,Manu,manu,Mid-Market,3,2165.67,Ethnic Wear,0
+231,Michael Kors,michaelkors,Premium,3,5970.0,Accessories & Beauty,0
+232,Mode by Red Tape,modebyredtape,Premium,3,4399.0,Bottomwear,0
+233,Naari,naari,Value,3,1272.33,Bottomwear,0
+234,Nautica,nautica,Premium,3,3899.0,Bottomwear,0
+235,Nike,nike,Mid-Market,3,1961.67,Topwear,0
+236,PANIT,panit,Mid-Market,3,1532.33,Topwear,0
+237,Qurvii,qurvii,Mid-Market,3,2461.67,Topwear,0
+238,Rohit Bal Limited,rohitballimited,Premium,3,4081.33,Ethnic Wear,0
+239,Rute,rute,Mid-Market,3,1232.33,Bottomwear,0
+240,SALWAR STUDIO,salwarstudio,Value,3,763.0,Ethnic Wear,0
+241,SG YUVRAJ,sgyuvraj,Mid-Market,3,1147.67,Ethnic Wear,0
+242,SHOWOFF,showoff,Value,3,818.33,Ethnic Wear,0
+243,Soie,soie,Value,3,723.67,Home & Lifestyle,0
+244,Stylum,stylum,Mid-Market,3,1999.33,Ethnic Wear,0
+245,Tiber Taber,tibertaber,Mid-Market,3,1253.33,Ethnic Wear,0
+246,Trendyol,trendyol,Mid-Market,3,2365.67,Bottomwear,0
+247,Yufta,yufta,Mid-Market,3,2165.67,Ethnic Wear,0
+248,Zink London,zinklondon,Premium,3,2899.0,Dresses & Jumpsuits,0
+249,indus route by Pantaloons,indusroutebypantaloons,Value,3,867.33,Ethnic Wear,0
+250,pspeaches,pspeaches,Mid-Market,3,1449.33,Ethnic Wear,0
+251,ADA,ada,Mid-Market,2,1494.5,Ethnic Wear,0
+252,AKIMIA,akimia,Mid-Market,2,1249.0,Bottomwear,0
+253,Aayna,aayna,Premium,2,3099.0,Bottomwear,0
+254,Ajile by Pantaloons,ajilebypantaloons,Value,2,699.0,Bottomwear,0
+255,Amante,amante,Mid-Market,2,1072.5,Bottomwear,0
+256,Arch Elements,archelements,Mid-Market,2,1111.0,Ethnic Wear,0
+257,BETTY,betty,Premium,2,3825.0,Ethnic Wear,0
+258,BOWER,bower,Mid-Market,2,1999.0,Topwear,0
+259,Banarasi Style,banarasistyle,Mid-Market,2,2466.5,Ethnic Wear,0
+260,Be Indi,beindi,Mid-Market,2,1277.0,Dresses & Jumpsuits,0
+261,Belliskey,belliskey,Premium,2,2599.0,Bottomwear,0
+262,Bitiya by Bhama,bitiyabybhama,Mid-Market,2,1182.5,Ethnic Wear,0
+263,CODE by Lifestyle,codebylifestyle,Mid-Market,2,1699.0,Dresses & Jumpsuits,0
+264,Carlton London,carltonlondon,Mid-Market,2,1349.0,Topwear,0
+265,Carrera,carrera,Premium,2,4899.0,Home & Lifestyle,0
+266,Cherokee,cherokee,Mid-Market,2,2099.0,Bottomwear,0
+267,Colour Me by Melange,colourmebymelange,Mid-Market,2,1199.0,Bottomwear,0
+268,DDecor,ddecor,Premium,2,3999.0,Home & Lifestyle,0
+269,Dazzio,dazzio,Mid-Market,2,1079.0,Ethnic Wear,0
+270,DeFacto,defacto,Mid-Market,2,2499.0,Bottomwear,0
+271,Deewa,deewa,Mid-Market,2,1449.0,Bottomwear,0
+272,Desi Weavess,desiweavess,Mid-Market,2,1649.0,Topwear,0
+273,Eavan,eavan,Mid-Market,2,1899.0,Dresses & Jumpsuits,0
+274,Enamor,enamor,Value,2,574.0,Bottomwear,0
+275,EthnoVogue,ethnovogue,Premium,2,5191.5,Dresses & Jumpsuits,0
+276,EverHOME,everhome,Value,2,806.5,Home & Lifestyle,0
+277,FABRIC FITOOR,fabricfitoor,Mid-Market,2,2449.0,Accessories & Beauty,0
+278,FIDO DIDO,fidodido,Value,2,524.0,Bottomwear,0
+279,FREAKINS,freakins,Mid-Market,2,1999.0,Bottomwear,0
+280,FabAlley Curve,faballeycurve,Mid-Market,2,2000.0,Accessories & Beauty,0
+281,Femella,femella,Mid-Market,2,2399.0,Accessories & Beauty,0
+282,HARBORNBAY,harbornbay,Value,2,424.5,Bottomwear,0
+283,Honey by Pantaloons,honeybypantaloons,Mid-Market,2,1249.0,Accessories & Beauty,0
+284,Hubberholme,hubberholme,Mid-Market,2,1174.0,Bottomwear,0
+285,IVOC,ivoc,Value,2,659.0,Ethnic Wear,0
+286,IkDaiya,ikdaiya,Premium,2,4948.0,Ethnic Wear,0
+287,Indibelle,indibelle,Value,2,964.5,Bottomwear,0
+288,Indietoga,indietoga,Premium,2,2733.5,Topwear,0
+289,Ira Soleil,irasoleil,Mid-Market,2,2035.0,Bottomwear,0
+290,JAIPUR ATTIRE,jaipurattire,Mid-Market,2,1599.0,Bottomwear,0
+291,JAIPURI BUNAAI,jaipuribunaai,Premium,2,3999.0,Ethnic Wear,0
+292,KID1,kid1,Value,2,674.0,Ethnic Wear,0
+293,Karmic Vision,karmicvision,Mid-Market,2,2049.0,Bottomwear,0
+294,M&H Our Water,mhourwater,Mid-Market,2,2399.0,Bottomwear,0
+295,MAGRE,magre,Premium,2,3040.0,Dresses & Jumpsuits,0
+296,MALHAAR,malhaar,Mid-Market,2,1574.0,Ethnic Wear,0
+297,MISH,mish,Mid-Market,2,1599.0,Topwear,0
+298,Meeranshi,meeranshi,Premium,2,2949.0,Ethnic Wear,0
+299,OM SAI LATEST CREATION,omsailatestcreation,Mid-Market,2,1999.0,Ethnic Wear,0
+300,Off Label,offlabel,Mid-Market,2,1699.0,Bottomwear,0
+301,Ojjasvi,ojjasvi,Mid-Market,2,1599.0,Ethnic Wear,0
+302,PINKSKY,pinksky,Premium,2,2909.5,Bottomwear,0
+303,Paralians,paralians,Value,2,999.0,Topwear,0
+304,Park Avenue,parkavenue,Value,2,569.0,Accessories & Beauty,0
+305,Prakhya,prakhya,Premium,2,3898.0,Ethnic Wear,0
+306,ROVING MODE,rovingmode,Mid-Market,2,2090.0,Bottomwear,0
+307,Rajnandini,rajnandini,Mid-Market,2,2329.5,Ethnic Wear,0
+308,SQew,sqew,Premium,2,2725.0,Dresses & Jumpsuits,0
+309,SWAYAM,swayam,Mid-Market,2,1561.5,Home & Lifestyle,0
+310,Shakumbhari,shakumbhari,Mid-Market,2,1438.0,Ethnic Wear,0
+311,Sweet Dreams,sweetdreams,Mid-Market,2,1049.0,Accessories & Beauty,0
+312,TARAMA,tarama,Premium,2,2849.0,Bottomwear,0
+313,The Pink Moon,thepinkmoon,Mid-Market,2,1999.0,Topwear,0
+314,Twisha,twisha,Mid-Market,2,1119.0,Ethnic Wear,0
+315,U.S. Polo Assn. Kids,uspoloassnkids,Mid-Market,2,1066.5,Accessories & Beauty,0
+316,United Colors of Benetton,unitedcolorsofbenetton,Premium,2,4049.0,Bottomwear,0
+317,V&M,vm,Mid-Market,2,2449.0,Bottomwear,0
+318,Van Heusen Woman,vanheusenwoman,Mid-Market,2,2149.0,Bottomwear,0
+319,Very Me,veryme,Mid-Market,2,1234.0,Ethnic Wear,0
+320,WEDZE By Decathlon,wedzebydecathlon,Value,2,999.0,Topwear,0
+321,WITH,with,Value,2,648.0,Topwear,0
+322,WineRed,winered,Mid-Market,2,1649.0,Bottomwear,0
+323,ZUSH,zush,Mid-Market,2,1274.0,Bottomwear,0
+324,abof,abof,Mid-Market,2,1249.0,Bottomwear,0
+325,akavya,akavya,Value,2,536.5,Ethnic Wear,0
+326,heemara,heemara,Premium,2,7299.0,Ethnic Wear,0
+327,irin,irin,Mid-Market,2,1659.0,Ethnic Wear,0
+328,612 league,612league,Mid-Market,1,1047.0,Ethnic Wear,0
+329,A.T.U.N All Things Uber Nice,atunallthingsubernice,Mid-Market,1,1949.0,Ethnic Wear,0
+330,AASI - HOUSE OF NAYO,aasihouseofnayo,Premium,1,2999.0,Ethnic Wear,0
+331,ADIVA,adiva,Mid-Market,1,1799.0,Ethnic Wear,0
+332,AIGNER,aigner,Premium,1,3640.0,Accessories & Beauty,0
+333,ANNA SUI,annasui,Premium,1,4600.0,Accessories & Beauty,0
+334,Aasiya,aasiya,Mid-Market,1,2499.0,Ethnic Wear,0
+335,Aasvaa,aasvaa,Premium,1,4902.0,Ethnic Wear,0
+336,Aawari,aawari,Value,1,750.0,Bottomwear,0
+337,Abhishti,abhishti,Mid-Market,1,1079.0,Bottomwear,0
+338,Aeropostale,aeropostale,Premium,1,2799.0,Bottomwear,0
+339,Alcis,alcis,Value,1,749.0,Topwear,0
+340,Alena,alena,Mid-Market,1,1599.0,Topwear,0
+341,Alina decor,alinadecor,Value,1,594.0,Home & Lifestyle,0
+342,Allen Solly Tribe,allensollytribe,Mid-Market,1,1799.0,Bottomwear,0
+343,Alom,alom,Mid-Market,1,1259.0,Dresses & Jumpsuits,0
+344,American Crew,americancrew,Premium,1,2999.0,Bottomwear,0
+345,An Episode,anepisode,Mid-Market,1,1899.0,Dresses & Jumpsuits,0
+346,Aprique FAB,apriquefab,Mid-Market,1,1499.0,Bottomwear,0
+347,Arrow,arrow,Mid-Market,1,1169.0,Bottomwear,0
+348,Aujjessa,aujjessa,Mid-Market,1,1199.0,Bottomwear,0
+349,Ayaany,ayaany,Mid-Market,1,1199.0,Topwear,0
+350,BOMBAY DYEING,bombaydyeing,Value,1,674.0,Home & Lifestyle,0
+351,BRINNS,brinns,Mid-Market,1,1900.0,Accessories & Beauty,0
+352,Being Human,beinghuman,Mid-Market,1,1079.0,Topwear,0
+353,Bene Kleed,benekleed,Mid-Market,1,1499.0,Bottomwear,0
+354,Bitz,bitz,Value,1,699.0,Bottomwear,0
+355,BlissClub,blissclub,Mid-Market,1,2299.0,Home & Lifestyle,0
+356,Blue Saint,bluesaint,Mid-Market,1,1019.0,Ethnic Wear,0
+357,BoStreet,bostreet,Mid-Market,1,1849.0,Bottomwear,0
+358,Bossini,bossini,Value,1,899.0,Topwear,0
+359,Bronz,bronz,Value,1,699.0,Topwear,0
+360,C9 AIRWEAR,c9airwear,Value,1,799.0,Bottomwear,0
+361,CHILL WINSTON,chillwinston,Value,1,989.0,Ethnic Wear,0
+362,CHRISTY,christy,Value,1,898.0,Home & Lifestyle,0
+363,Camey,camey,Value,1,899.0,Bottomwear,0
+364,Cation,cation,Premium,1,3299.0,Dresses & Jumpsuits,0
+365,Chhabra 555,chhabra555,Premium,1,8950.0,Ethnic Wear,0
+366,Code 61,code61,Mid-Market,1,2399.0,Bottomwear,0
+367,ColorPlus,colorplus,Mid-Market,1,1199.0,Bottomwear,0
+368,DAVID BECKHAM,davidbeckham,Mid-Market,1,1740.0,Accessories & Beauty,0
+369,DIVYANK,divyank,Mid-Market,1,1999.0,Ethnic Wear,0
+370,DODO & MOA,dodomoa,Mid-Market,1,1790.0,Topwear,0
+371,DesiNoor.com,desinoorcom,Mid-Market,1,1295.0,Topwear,0
+372,Dollar Missy,dollarmissy,Mid-Market,1,1558.0,Bottomwear,0
+373,EVERDION,everdion,Mid-Market,1,1399.0,Bottomwear,0
+374,Earthen BY INDYA,earthenbyindya,Mid-Market,1,2200.0,Dresses & Jumpsuits,0
+375,FORCLAZ By Decathlon,forclazbydecathlon,Premium,1,2999.0,Bottomwear,0
+376,Fabriko,fabriko,Mid-Market,1,1999.0,Ethnic Wear,0
+377,Forever New,forevernew,Premium,1,4000.0,Bottomwear,0
+378,FurryFlair,furryflair,Mid-Market,1,1499.0,Accessories & Beauty,0
+379,GAS,gas,Premium,1,3595.0,Accessories & Beauty,0
+380,GMF,gmf,Mid-Market,1,1959.0,Home & Lifestyle,0
+381,Gatha,gatha,Mid-Market,1,1274.0,Ethnic Wear,0
+382,Geroo Jaipur,geroojaipur,Mid-Market,1,1572.0,Bottomwear,0
+383,Get Glamr,getglamr,Premium,1,2799.0,Ethnic Wear,0
+384,Ginni Arora Label,ginniaroralabel,Mid-Market,1,1199.0,Bottomwear,0
+385,Globus,globus,Premium,1,3499.0,Bottomwear,0
+386,I AM FOR YOU,iamforyou,Value,1,999.0,Dresses & Jumpsuits,0
+387,IX IMPRESSION,iximpression,Mid-Market,1,2199.0,Accessories & Beauty,0
+388,Independence Club,independenceclub,Mid-Market,1,1356.0,Ethnic Wear,0
+389,Ives,ives,Mid-Market,1,1099.0,Topwear,0
+390,JAINISH,jainish,Value,1,307.0,Ethnic Wear,0
+391,JC Collection,jccollection,Premium,1,5999.0,Dresses & Jumpsuits,0
+392,Jansons,jansons,Value,1,464.0,Ethnic Wear,0
+393,Jinfo,jinfo,Mid-Market,1,1289.0,Ethnic Wear,0
+394,Jockey,jockey,Value,1,679.0,Topwear,0
+395,KLOTTHE,klotthe,Premium,1,2829.0,Ethnic Wear,0
+396,Kanvin,kanvin,Value,1,799.0,Topwear,0
+397,Keds,keds,Premium,1,3899.0,Footwear,0
+398,Kenneth Cole,kennethcole,Mid-Market,1,2463.0,Accessories & Beauty,0
+399,Khoday Williams,khodaywilliams,Value,1,600.0,Ethnic Wear,0
+400,Kook N Keech Emoji,kooknkeechemoji,Mid-Market,1,1299.0,Bottomwear,0
+401,Kurti's by Menka,kurtisbymenka,Value,1,874.0,Ethnic Wear,0
+402,L.A. SEVEN,laseven,Value,1,749.0,Ethnic Wear,0
+403,LABEL REGALIA,labelregalia,Mid-Market,1,2499.0,Dresses & Jumpsuits,0
+404,La Zoire,lazoire,Mid-Market,1,1599.0,Topwear,0
+405,Label Ritu Kumar,labelritukumar,Premium,1,2900.0,Topwear,0
+406,Lara Karen,larakaren,Mid-Market,1,1999.0,Bottomwear,0
+407,Lovely Lady,lovelylady,Mid-Market,1,1199.0,Bottomwear,0
+408,M&H Easy,mheasy,Mid-Market,1,1299.0,Bottomwear,0
+409,MAIYEE,maiyee,Mid-Market,1,1199.0,Bottomwear,0
+410,MARK HOME,markhome,Mid-Market,1,1959.0,Home & Lifestyle,0
+411,MIMOSA,mimosa,Mid-Market,1,1195.0,Accessories & Beauty,0
+412,MIRAVAN,miravan,Premium,1,5999.0,Ethnic Wear,0
+413,MOHANLAL SONS,mohanlalsons,Value,1,822.0,Accessories & Beauty,0
+414,Madame,madame,Premium,1,3499.0,Dresses & Jumpsuits,0
+415,Martini,martini,Mid-Market,1,1290.0,Dresses & Jumpsuits,0
+416,Molcha,molcha,Premium,1,3000.0,Bottomwear,0
+417,MomToBe,momtobe,Premium,1,2997.0,Home & Lifestyle,0
+418,Monte Carlo,montecarlo,Mid-Market,1,1501.0,Bottomwear,0
+419,Nature Casuals,naturecasuals,Value,1,747.0,Ethnic Wear,0
+420,Nick&Jess,nickjess,Value,1,499.0,Ethnic Wear,0
+421,PIVOTO,pivoto,Mid-Market,1,1116.0,Ethnic Wear,0
+422,POONAM DESIGNER,poonamdesigner,Mid-Market,1,2499.0,Ethnic Wear,0
+423,PURYS,purys,Mid-Market,1,1899.0,Bottomwear,0
+424,Pantaloons Junior,pantaloonsjunior,Value,1,468.0,Ethnic Wear,0
+425,Peaches,peaches,Premium,1,6500.0,Ethnic Wear,0
+426,Pistaa,pistaa,Mid-Market,1,1799.0,Ethnic Wear,0
+427,Police,police,Premium,1,2695.0,Accessories & Beauty,0
+428,Popwings,popwings,Mid-Market,1,1299.0,Bottomwear,0
+429,Portico New York,porticonewyork,Premium,1,2999.0,Home & Lifestyle,0
+430,Prakrti,prakrti,Mid-Market,1,1899.0,Ethnic Wear,0
+431,PrettyPlus by Desinoor.com,prettyplusbydesinoorcom,Mid-Market,1,2195.0,Dresses & Jumpsuits,0
+432,Puma,puma,Premium,1,2999.0,Bottomwear,0
+433,Purple Feather,purplefeather,Mid-Market,1,1499.0,Bottomwear,0
+434,Qraa Men,qraamen,Value,1,336.0,Accessories & Beauty,0
+435,ROMEE,romee,Mid-Market,1,1999.0,Topwear,0
+436,ROYAL KURTA,royalkurta,Value,1,799.0,Ethnic Wear,0
+437,Rain & Rainbow,rainrainbow,Mid-Market,1,1595.0,Topwear,0
+438,Rajasthan Decor,rajasthandecor,Value,1,629.0,Home & Lifestyle,0
+439,Rajesh Silk Mills,rajeshsilkmills,Value,1,929.0,Ethnic Wear,0
+440,Roly Poly,rolypoly,Premium,1,2663.0,Ethnic Wear,0
+441,Rosaline by Zivame,rosalinebyzivame,Value,1,599.0,Topwear,0
+442,Routeen,routeen,Mid-Market,1,1924.0,Ethnic Wear,0
+443,Rozia,rozia,Mid-Market,1,1091.0,Accessories & Beauty,0
+444,Rudra Bazaar,rudrabazaar,Premium,1,6999.0,Ethnic Wear,0
+445,Rue Collection,ruecollection,Mid-Market,1,1999.0,Accessories & Beauty,0
+446,Russell Athletic,russellathletic,Premium,1,2999.0,Accessories & Beauty,0
+447,Rustorange,rustorange,Premium,1,3649.0,Ethnic Wear,0
+448,SIRIKIT,sirikit,Mid-Market,1,1099.0,Dresses & Jumpsuits,0
+449,SUTRAM,sutram,Value,1,699.0,Ethnic Wear,0
+450,SWHF,swhf,Mid-Market,1,1499.0,Home & Lifestyle,0
+451,Sanjhi,sanjhi,Value,1,779.0,Ethnic Wear,0
+452,Sanwara,sanwara,Mid-Market,1,2099.0,Ethnic Wear,0
+453,Saree Swarg,sareeswarg,Mid-Market,1,1650.0,Ethnic Wear,0
+454,Seerat,seerat,Premium,1,7900.0,Ethnic Wear,0
+455,Senyora,senyora,Mid-Market,1,1999.0,Topwear,0
+456,Shaily,shaily,Premium,1,3899.0,Ethnic Wear,0
+457,Shoe Couture,shoecouture,Mid-Market,1,1214.0,Footwear,0
+458,Silai Bunai,silaibunai,Mid-Market,1,1299.0,Ethnic Wear,0
+459,Silk India,silkindia,Mid-Market,1,2099.0,Ethnic Wear,0
+460,Slenor,slenor,Mid-Market,1,2499.0,Dresses & Jumpsuits,0
+461,Solemio,solemio,Value,1,847.0,Ethnic Wear,0
+462,Souchii,souchii,Value,1,849.0,Bottomwear,0
+463,Span,span,Premium,1,2999.0,Bottomwear,0
+464,Sringam,sringam,Value,1,719.0,Accessories & Beauty,0
+465,Stylo Bug,stylobug,Value,1,698.0,Dresses & Jumpsuits,0
+466,Sugr,sugr,Value,1,799.0,Bottomwear,0
+467,TANKHI,tankhi,Mid-Market,1,1799.0,Ethnic Wear,0
+468,TAYHAA,tayhaa,Value,1,350.0,Home & Lifestyle,0
+469,THE CLOTHING FACTORY,theclothingfactory,Mid-Market,1,1790.0,Topwear,0
+470,THE NKS PLUS,thenksplus,Mid-Market,1,1499.0,Ethnic Wear,0
+471,THREAD MUSTER,threadmuster,Mid-Market,1,2499.0,Dresses & Jumpsuits,0
+472,TJORI,tjori,Premium,1,3055.0,Accessories & Beauty,0
+473,Terry Fator,terryfator,Value,1,369.0,Ethnic Wear,0
+474,The Magic Wand,themagicwand,Value,1,899.0,Ethnic Wear,0
+475,The Vanca,thevanca,Mid-Market,1,1899.0,Dresses & Jumpsuits,0
+476,The White Willow,thewhitewillow,Mid-Market,1,1399.0,Home & Lifestyle,0
+477,Tikhi Imli,tikhiimli,Mid-Market,1,1598.0,Ethnic Wear,0
+478,Trident,trident,Value,1,539.0,Home & Lifestyle,0
+479,U.S. Polo Assn. Denim Co.,uspoloassndenimco,Premium,1,3499.0,Bottomwear,0
+480,URBAN DREAM,urbandream,Premium,1,2999.0,Home & Lifestyle,0
+481,VEDANA,vedana,Mid-Market,1,1299.0,Bottomwear,0
+482,Van Heusen,vanheusen,Mid-Market,1,2299.0,Topwear,0
+483,Vbuyz,vbuyz,Premium,1,4999.0,Ethnic Wear,0
+484,VividArtsy,vividartsy,Value,1,645.0,Topwear,0
+485,WISHFUL,wishful,Mid-Market,1,2499.0,Bottomwear,0
+486,Women Touch,womentouch,Mid-Market,1,1999.0,Topwear,0
+487,Xpose,xpose,Mid-Market,1,1899.0,Bottomwear,0
+488,YAK YAK,yakyak,Value,1,599.0,Bottomwear,0
+489,YOONOY,yoonoy,Mid-Market,1,2290.0,Bottomwear,0
+490,ZHEIA,zheia,Mid-Market,1,2299.0,Bottomwear,0
+491,Zima Leto,zimaleto,Premium,1,2799.0,Dresses & Jumpsuits,0
+492,Zivame,zivame,Value,1,495.0,Accessories & Beauty,0
+493,Zotw,zotw,Mid-Market,1,1049.0,Ethnic Wear,0
+494,clorals,clorals,Mid-Market,1,1999.0,Topwear,0
+495,elleven,elleven,Mid-Market,1,1299.0,Bottomwear,0
+496,iki chic,ikichic,Premium,1,4299.0,Dresses & Jumpsuits,0
+497,mirari,mirari,Mid-Market,1,1499.0,Ethnic Wear,0
+498,mokshi,mokshi,Premium,1,2999.0,Ethnic Wear,0
+499,wild U,wildu,Premium,1,2990.0,Dresses & Jumpsuits,0

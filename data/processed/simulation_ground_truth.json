@@ -1,0 +1,37 @@
+{
+  "ANOM_1": {
+    "brand": "Tokyo Talkies",
+    "category": "Bottomwear",
+    "weeks": "32-40",
+    "cause": "Size/Fit - Too Small",
+    "rows_affected": 737
+  },
+  "ANOM_2": {
+    "brand": "SASSAFRAS",
+    "category": "Topwear",
+    "weeks": "41-46",
+    "cause": "Quality/Defect",
+    "rows_affected": 242
+  },
+  "ANOM_3": {
+    "brand": "Anouk",
+    "category": "Ethnic Wear",
+    "weeks": "22-28",
+    "cause": "Image Mismatch",
+    "rows_affected": 1071
+  },
+  "ANOM_4": {
+    "brand": "Roadster",
+    "category": "Bottomwear/Topwear SKUs",
+    "weeks": "47-51",
+    "cause": "Wrong Product Delivered",
+    "rows_affected": 456
+  },
+  "ANOM_5": {
+    "brand": "Multiple Brands",
+    "category": "Jaipur & Lucknow Hub",
+    "weeks": "18-25",
+    "cause": "Damaged in Transit",
+    "rows_affected": 829
+  }
+}

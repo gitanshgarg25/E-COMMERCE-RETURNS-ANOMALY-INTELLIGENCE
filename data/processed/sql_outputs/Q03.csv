@@ -1,0 +1,8 @@
+reason_group,return_requests,returned_units,share_of_returns_pct,return_rate_contribution_pct,refund_impact_inr,reverse_logistics_inr,avg_days_to_return
+Size/Fit,5436,5576,39.28,8.69,9209871.6,919537.87,4.51
+Changed Mind,2087,2131,15.01,3.32,3577179.3,350242.55,4.35
+Quality/Defect,1983,2038,14.36,3.18,3355157.35,333764.49,4.34
+Image Mismatch,1702,1747,12.31,2.72,2818006.45,286245.87,4.46
+Late Delivery,986,1008,7.1,1.57,1676989.55,166116.57,4.62
+Wrong Product,889,923,6.5,1.44,1547489.5,150749.61,4.26
+Damaged in Transit,747,773,5.45,1.2,1248921.05,127126.92,4.69

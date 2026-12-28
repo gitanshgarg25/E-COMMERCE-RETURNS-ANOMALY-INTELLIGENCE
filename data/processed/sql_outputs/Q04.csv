@@ -1,0 +1,6 @@
+retail_event_flag,delivered_orders,delivered_units,returned_units,unit_return_rate_pct,avg_unit_price_inr,cod_share_pct
+EOSS Summer,3192,4396,993,22.59,1708.88,34.81
+Republic Day Sale,1747,2405,496,20.62,1741.63,34.68
+Normal,31334,42920,8603,20.04,1720.35,34.78
+EOSS Winter,3115,4267,831,19.48,1736.46,35.29
+Festive/Diwali Sale,7439,10166,1947,19.15,1717.38,34.68

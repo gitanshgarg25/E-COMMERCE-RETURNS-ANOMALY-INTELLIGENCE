@@ -1,0 +1,2 @@
+total_orders,delivered_orders,cancelled_orders,rto_orders,rto_rate_pct,delivered_units,completed_returned_orders,requested_return_orders,completed_returned_units,order_return_rate_pct,unit_return_rate_pct,line_request_rate_pct,gross_delivered_gmv_inr,refund_amount_inr,refund_pct_of_gmv,reverse_logistics_inr
+50000,46827,1700,1473,2.95,64154,11921,13074,12870,25.46,20.06,23.48,110485645.35,23433614.8,21.21,2333783.88

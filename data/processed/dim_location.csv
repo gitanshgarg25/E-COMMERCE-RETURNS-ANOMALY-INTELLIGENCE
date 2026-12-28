@@ -1,0 +1,141 @@
+pincode,city,state,region,city_tier,fulfillment_zone
+560001,Bengaluru,Karnataka,South,Tier 1,BLR-Hub
+560004,Bengaluru,Karnataka,South,Tier 1,BLR-Hub
+560012,Bengaluru,Karnataka,South,Tier 1,BLR-Hub
+560025,Bengaluru,Karnataka,South,Tier 1,BLR-Hub
+560038,Bengaluru,Karnataka,South,Tier 1,BLR-Hub
+400001,Mumbai,Maharashtra,West,Tier 1,BOM-Hub
+400004,Mumbai,Maharashtra,West,Tier 1,BOM-Hub
+400012,Mumbai,Maharashtra,West,Tier 1,BOM-Hub
+400025,Mumbai,Maharashtra,West,Tier 1,BOM-Hub
+400038,Mumbai,Maharashtra,West,Tier 1,BOM-Hub
+110001,Delhi,Delhi,North,Tier 1,DEL-Hub
+110004,Delhi,Delhi,North,Tier 1,DEL-Hub
+110012,Delhi,Delhi,North,Tier 1,DEL-Hub
+110025,Delhi,Delhi,North,Tier 1,DEL-Hub
+110038,Delhi,Delhi,North,Tier 1,DEL-Hub
+122001,Gurugram,Haryana,North,Tier 1,DEL-Hub
+122004,Gurugram,Haryana,North,Tier 1,DEL-Hub
+122012,Gurugram,Haryana,North,Tier 1,DEL-Hub
+122025,Gurugram,Haryana,North,Tier 1,DEL-Hub
+122038,Gurugram,Haryana,North,Tier 1,DEL-Hub
+201001,Noida,Uttar Pradesh,North,Tier 1,DEL-Hub
+201004,Noida,Uttar Pradesh,North,Tier 1,DEL-Hub
+201012,Noida,Uttar Pradesh,North,Tier 1,DEL-Hub
+201025,Noida,Uttar Pradesh,North,Tier 1,DEL-Hub
+201038,Noida,Uttar Pradesh,North,Tier 1,DEL-Hub
+500001,Hyderabad,Telangana,South,Tier 1,HYD-Hub
+500004,Hyderabad,Telangana,South,Tier 1,HYD-Hub
+500012,Hyderabad,Telangana,South,Tier 1,HYD-Hub
+500025,Hyderabad,Telangana,South,Tier 1,HYD-Hub
+500038,Hyderabad,Telangana,South,Tier 1,HYD-Hub
+411001,Pune,Maharashtra,West,Tier 1,PNQ-Hub
+411004,Pune,Maharashtra,West,Tier 1,PNQ-Hub
+411012,Pune,Maharashtra,West,Tier 1,PNQ-Hub
+411025,Pune,Maharashtra,West,Tier 1,PNQ-Hub
+411038,Pune,Maharashtra,West,Tier 1,PNQ-Hub
+600001,Chennai,Tamil Nadu,South,Tier 1,MAA-Hub
+600004,Chennai,Tamil Nadu,South,Tier 1,MAA-Hub
+600012,Chennai,Tamil Nadu,South,Tier 1,MAA-Hub
+600025,Chennai,Tamil Nadu,South,Tier 1,MAA-Hub
+600038,Chennai,Tamil Nadu,South,Tier 1,MAA-Hub
+700001,Kolkata,West Bengal,East,Tier 1,CCU-Hub
+700004,Kolkata,West Bengal,East,Tier 1,CCU-Hub
+700012,Kolkata,West Bengal,East,Tier 1,CCU-Hub
+700025,Kolkata,West Bengal,East,Tier 1,CCU-Hub
+700038,Kolkata,West Bengal,East,Tier 1,CCU-Hub
+380001,Ahmedabad,Gujarat,West,Tier 1,AMD-Hub
+380004,Ahmedabad,Gujarat,West,Tier 1,AMD-Hub
+380012,Ahmedabad,Gujarat,West,Tier 1,AMD-Hub
+380025,Ahmedabad,Gujarat,West,Tier 1,AMD-Hub
+380038,Ahmedabad,Gujarat,West,Tier 1,AMD-Hub
+302001,Jaipur,Rajasthan,North,Tier 2,JAI-Hub
+302004,Jaipur,Rajasthan,North,Tier 2,JAI-Hub
+302012,Jaipur,Rajasthan,North,Tier 2,JAI-Hub
+302025,Jaipur,Rajasthan,North,Tier 2,JAI-Hub
+302038,Jaipur,Rajasthan,North,Tier 2,JAI-Hub
+226001,Lucknow,Uttar Pradesh,North,Tier 2,LKO-Hub
+226004,Lucknow,Uttar Pradesh,North,Tier 2,LKO-Hub
+226012,Lucknow,Uttar Pradesh,North,Tier 2,LKO-Hub
+226025,Lucknow,Uttar Pradesh,North,Tier 2,LKO-Hub
+226038,Lucknow,Uttar Pradesh,North,Tier 2,LKO-Hub
+160001,Chandigarh,Chandigarh,North,Tier 2,IXC-Hub
+160004,Chandigarh,Chandigarh,North,Tier 2,IXC-Hub
+160012,Chandigarh,Chandigarh,North,Tier 2,IXC-Hub
+160025,Chandigarh,Chandigarh,North,Tier 2,IXC-Hub
+160038,Chandigarh,Chandigarh,North,Tier 2,IXC-Hub
+452001,Indore,Madhya Pradesh,Central,Tier 2,IDR-Hub
+452004,Indore,Madhya Pradesh,Central,Tier 2,IDR-Hub
+452012,Indore,Madhya Pradesh,Central,Tier 2,IDR-Hub
+452025,Indore,Madhya Pradesh,Central,Tier 2,IDR-Hub
+452038,Indore,Madhya Pradesh,Central,Tier 2,IDR-Hub
+395001,Surat,Gujarat,West,Tier 2,STV-Hub
+395004,Surat,Gujarat,West,Tier 2,STV-Hub
+395012,Surat,Gujarat,West,Tier 2,STV-Hub
+395025,Surat,Gujarat,West,Tier 2,STV-Hub
+395038,Surat,Gujarat,West,Tier 2,STV-Hub
+682001,Kochi,Kerala,South,Tier 2,COK-Hub
+682004,Kochi,Kerala,South,Tier 2,COK-Hub
+682012,Kochi,Kerala,South,Tier 2,COK-Hub
+682025,Kochi,Kerala,South,Tier 2,COK-Hub
+682038,Kochi,Kerala,South,Tier 2,COK-Hub
+440001,Nagpur,Maharashtra,West,Tier 2,NAG-Hub
+440004,Nagpur,Maharashtra,West,Tier 2,NAG-Hub
+440012,Nagpur,Maharashtra,West,Tier 2,NAG-Hub
+440025,Nagpur,Maharashtra,West,Tier 2,NAG-Hub
+440038,Nagpur,Maharashtra,West,Tier 2,NAG-Hub
+462001,Bhopal,Madhya Pradesh,Central,Tier 2,BHO-Hub
+462004,Bhopal,Madhya Pradesh,Central,Tier 2,BHO-Hub
+462012,Bhopal,Madhya Pradesh,Central,Tier 2,BHO-Hub
+462025,Bhopal,Madhya Pradesh,Central,Tier 2,BHO-Hub
+462038,Bhopal,Madhya Pradesh,Central,Tier 2,BHO-Hub
+641001,Coimbatore,Tamil Nadu,South,Tier 2,CJB-Hub
+641004,Coimbatore,Tamil Nadu,South,Tier 2,CJB-Hub
+641012,Coimbatore,Tamil Nadu,South,Tier 2,CJB-Hub
+641025,Coimbatore,Tamil Nadu,South,Tier 2,CJB-Hub
+641038,Coimbatore,Tamil Nadu,South,Tier 2,CJB-Hub
+800001,Patna,Bihar,East,Tier 2,PAT-Hub
+800004,Patna,Bihar,East,Tier 2,PAT-Hub
+800012,Patna,Bihar,East,Tier 2,PAT-Hub
+800025,Patna,Bihar,East,Tier 2,PAT-Hub
+800038,Patna,Bihar,East,Tier 2,PAT-Hub
+751001,Bhubaneswar,Odisha,East,Tier 2,BBI-Hub
+751004,Bhubaneswar,Odisha,East,Tier 2,BBI-Hub
+751012,Bhubaneswar,Odisha,East,Tier 2,BBI-Hub
+751025,Bhubaneswar,Odisha,East,Tier 2,BBI-Hub
+751038,Bhubaneswar,Odisha,East,Tier 2,BBI-Hub
+390001,Vadodara,Gujarat,West,Tier 2,BDQ-Hub
+390004,Vadodara,Gujarat,West,Tier 2,BDQ-Hub
+390012,Vadodara,Gujarat,West,Tier 2,BDQ-Hub
+390025,Vadodara,Gujarat,West,Tier 2,BDQ-Hub
+390038,Vadodara,Gujarat,West,Tier 2,BDQ-Hub
+208001,Kanpur,Uttar Pradesh,North,Tier 2,LKO-Hub
+208004,Kanpur,Uttar Pradesh,North,Tier 2,LKO-Hub
+208012,Kanpur,Uttar Pradesh,North,Tier 2,LKO-Hub
+208025,Kanpur,Uttar Pradesh,North,Tier 2,LKO-Hub
+208038,Kanpur,Uttar Pradesh,North,Tier 2,LKO-Hub
+781001,Guwahati,Assam,East,Tier 3,GAU-Hub
+781004,Guwahati,Assam,East,Tier 3,GAU-Hub
+781012,Guwahati,Assam,East,Tier 3,GAU-Hub
+781025,Guwahati,Assam,East,Tier 3,GAU-Hub
+781038,Guwahati,Assam,East,Tier 3,GAU-Hub
+570001,Mysuru,Karnataka,South,Tier 3,BLR-Hub
+570004,Mysuru,Karnataka,South,Tier 3,BLR-Hub
+570012,Mysuru,Karnataka,South,Tier 3,BLR-Hub
+570025,Mysuru,Karnataka,South,Tier 3,BLR-Hub
+570038,Mysuru,Karnataka,South,Tier 3,BLR-Hub
+248001,Dehradun,Uttarakhand,North,Tier 3,DEL-Hub
+248004,Dehradun,Uttarakhand,North,Tier 3,DEL-Hub
+248012,Dehradun,Uttarakhand,North,Tier 3,DEL-Hub
+248025,Dehradun,Uttarakhand,North,Tier 3,DEL-Hub
+248038,Dehradun,Uttarakhand,North,Tier 3,DEL-Hub
+422001,Nashik,Maharashtra,West,Tier 3,PNQ-Hub
+422004,Nashik,Maharashtra,West,Tier 3,PNQ-Hub
+422012,Nashik,Maharashtra,West,Tier 3,PNQ-Hub
+422025,Nashik,Maharashtra,West,Tier 3,PNQ-Hub
+422038,Nashik,Maharashtra,West,Tier 3,PNQ-Hub
+834001,Ranchi,Jharkhand,East,Tier 3,CCU-Hub
+834004,Ranchi,Jharkhand,East,Tier 3,CCU-Hub
+834012,Ranchi,Jharkhand,East,Tier 3,CCU-Hub
+834025,Ranchi,Jharkhand,East,Tier 3,CCU-Hub
+834038,Ranchi,Jharkhand,East,Tier 3,CCU-Hub

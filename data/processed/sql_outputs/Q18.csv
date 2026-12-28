@@ -1,0 +1,21 @@
+city,state,region,city_tier,fulfillment_zone,delivered_orders,delivered_units,returned_units,return_rate_pct,damaged_transit_rate_pct,cod_share_pct
+Ranchi,Jharkhand,East,Tier 3,CCU-Hub,517,718,170,23.68,0.84,60.03
+Jaipur,Rajasthan,North,Tier 2,JAI-Hub,2009,2714,606,22.33,3.32,46.55
+Patna,Bihar,East,Tier 2,PAT-Hub,644,887,198,22.32,0.9,46.29
+Guwahati,Assam,East,Tier 3,GAU-Hub,434,557,120,21.54,0.72,60.19
+Lucknow,Uttar Pradesh,North,Tier 2,LKO-Hub,1832,2531,544,21.49,2.92,42.4
+Dehradun,Uttarakhand,North,Tier 3,DEL-Hub,537,740,155,20.95,1.49,54.35
+Bhopal,Madhya Pradesh,Central,Tier 2,BHO-Hub,740,1035,215,20.77,1.35,48.1
+Bhubaneswar,Odisha,East,Tier 2,BBI-Hub,620,834,173,20.74,0.84,45.07
+Pune,Maharashtra,West,Tier 1,PNQ-Hub,2892,3974,824,20.73,1.03,28.05
+Surat,Gujarat,West,Tier 2,STV-Hub,1025,1407,291,20.68,1.35,45.96
+Indore,Madhya Pradesh,Central,Tier 2,IDR-Hub,1094,1527,308,20.17,1.05,48.37
+Mumbai,Maharashtra,West,Tier 1,BOM-Hub,4924,6812,1360,19.96,0.97,29.33
+Kolkata,West Bengal,East,Tier 1,CCU-Hub,2446,3406,679,19.94,1.17,29.23
+Hyderabad,Telangana,South,Tier 1,HYD-Hub,3041,4189,834,19.91,0.95,28.8
+Vadodara,Gujarat,West,Tier 2,BDQ-Hub,694,930,185,19.89,0.97,43.26
+Coimbatore,Tamil Nadu,South,Tier 2,CJB-Hub,811,1085,215,19.82,1.29,43.82
+Kochi,Kerala,South,Tier 2,COK-Hub,906,1252,248,19.81,1.36,46.38
+Nashik,Maharashtra,West,Tier 3,PNQ-Hub,407,552,109,19.75,1.81,54.0
+Delhi,Delhi,North,Tier 1,DEL-Hub,4499,6139,1212,19.74,1.24,30.11
+Nagpur,Maharashtra,West,Tier 2,NAG-Hub,828,1136,224,19.72,1.14,46.1

@@ -1,0 +1,5 @@
+city,period_label,brands_affected,delivered_units,returned_units,return_rate_pct,damaged_transit_rate_pct,damaged_share_of_returns_pct
+Jaipur,Weeks 18-25 (Spike Window),54,429,163,38.0,16.32,39.55
+Jaipur,Rest of Year (Baseline),168,2285,443,19.39,0.88,4.16
+Lucknow,Weeks 18-25 (Spike Window),54,412,126,30.58,11.65,35.56
+Lucknow,Rest of Year (Baseline),143,2119,418,19.73,1.23,5.59

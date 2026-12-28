@@ -1,0 +1,16 @@
+pincode,city,region,city_tier,fulfillment_zone,delivered_units,returned_units,return_rate_pct,damaged_transit_rate_pct
+302004,Jaipur,North,Tier 2,JAI-Hub,595,150,25.21,4.03
+226001,Lucknow,North,Tier 2,LKO-Hub,518,125,24.13,2.51
+302038,Jaipur,North,Tier 2,JAI-Hub,523,123,23.52,3.44
+452025,Indore,Central,Tier 2,IDR-Hub,309,71,22.98,1.62
+122012,Gurugram,North,Tier 1,DEL-Hub,639,146,22.85,1.88
+395012,Surat,West,Tier 2,STV-Hub,313,71,22.68,1.28
+500004,Hyderabad,South,Tier 1,HYD-Hub,718,159,22.14,0.42
+411012,Pune,West,Tier 1,PNQ-Hub,868,192,22.12,1.27
+641004,Coimbatore,South,Tier 2,CJB-Hub,303,67,22.11,1.98
+226012,Lucknow,North,Tier 2,LKO-Hub,507,112,22.09,3.55
+411004,Pune,West,Tier 1,PNQ-Hub,761,167,21.94,1.18
+440001,Nagpur,West,Tier 2,NAG-Hub,269,59,21.93,1.86
+201001,Noida,North,Tier 1,DEL-Hub,561,121,21.57,1.25
+600038,Chennai,South,Tier 1,MAA-Hub,748,161,21.52,0.53
+500012,Hyderabad,South,Tier 1,HYD-Hub,792,170,21.46,1.52
