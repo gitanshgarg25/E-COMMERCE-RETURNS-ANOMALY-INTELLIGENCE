@@ -56,6 +56,6 @@
 ---
 
 ## 4. Environment & Reproducibility
-- Python virtual environment: `.venv` (Python 3.9.6)
-- Installed packages: `pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`, `openpyxl`, `requests`
-- Database engine: `sqlite3` (zero-config, portable, ships with macOS & Python)
+- Python virtual environment: `.venv` (Python 3.9+)
+- Required packages (`requirements.txt`): `pandas`, `numpy`, `matplotlib`, `openpyxl`
+- Database engine: `sqlite3` (zero-config, portable, ships with Python standard library)

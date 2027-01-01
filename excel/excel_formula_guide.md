@@ -1,6 +1,6 @@
 # Excel Formula Guide & Interview Teaching Reference
 
-This guide explains every key formula implemented inside [Myntra_Returns_Anomaly_Intelligence.xlsx](file:///Users/gitanshgarg/Downloads/return%20anamoly/excel/Myntra_Returns_Anomaly_Intelligence.xlsx) — its syntax, how it works, why we used it, and a practical Myntra CX interview example.
+This guide explains every key formula implemented inside [Myntra_Returns_Anomaly_Intelligence.xlsx](./Myntra_Returns_Anomaly_Intelligence.xlsx) — its syntax, how it works, why we used it, and a practical Myntra CX interview example.
 
 ---
 
